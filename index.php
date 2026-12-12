@@ -17,6 +17,12 @@
     <div class="card shadow">
         <div class="card-header bg-primary text-white">
             <h3>SISTEM KASIR MINIMARKET</h3>
+            <p class="mb-0">
+    Selamat datang di aplikasi kasir minimarket.
+</p>
+<p class="small">
+    Melayani transaksi dengan cepat dan mudah.
+</p>
         </div>
 
         <div class="card-body">
