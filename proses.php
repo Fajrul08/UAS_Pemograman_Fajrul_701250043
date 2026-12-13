@@ -1,6 +1,12 @@
 
 <?php
 
+// Memastikan halaman hanya diakses melalui form
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header("Location: index.php");
+    exit;
+}
+
 require_once "class/Kasir.php";
 
 // Mengambil data dari form
