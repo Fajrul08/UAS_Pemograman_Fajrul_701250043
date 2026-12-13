@@ -21,6 +21,11 @@ if ($nama == '' || !is_numeric($harga) ||
     die("Data tidak valid!");
 }
 
+// Memastikan jumlah barang berupa bilangan bulat
+if (filter_var($jumlah, FILTER_VALIDATE_INT) === false) {
+    die("Jumlah barang harus berupa bilangan bulat!");
+}
+
 if ($harga <= 0 || $jumlah <= 0 || $bayar < 0) {
     die("Harga, jumlah, atau pembayaran tidak valid!");
 }
