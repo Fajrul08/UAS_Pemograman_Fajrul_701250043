@@ -17,12 +17,14 @@
     <div class="card shadow">
         <div class="card-header bg-primary text-white">
             <h3>SISTEM KASIR MINIMARKET</h3>
+
             <p class="mb-0">
-    Selamat datang di aplikasi kasir minimarket.
-</p>
-<p class="small">
-    Melayani transaksi dengan cepat dan mudah.
-</p>
+                Selamat datang di aplikasi kasir minimarket.
+            </p>
+
+            <p class="small">
+                Melayani transaksi dengan cepat dan mudah.
+            </p>
         </div>
 
         <div class="card-body">
@@ -32,31 +34,56 @@
             <form action="proses.php" method="POST">
 
                 <div class="mb-3">
-                    <label>Nama Barang</label>
-                    <input type="text" name="nama_barang"
-                    class="form-control" required>
+                    <label for="nama_barang">Nama Barang</label>
+                    <input
+                        type="text"
+                        id="nama_barang"
+                        name="nama_barang"
+                        class="form-control"
+                        required
+                    >
                 </div>
 
                 <div class="mb-3">
-                    <label>Harga Barang</label>
-                    <input type="number" name="harga"
-                    class="form-control" required>
+                    <label for="harga">Harga Barang</label>
+                    <input
+                        type="number"
+                        id="harga"
+                        name="harga"
+                        class="form-control"
+                        min="1"
+                        step="1"
+                        required
+                    >
                 </div>
 
                 <div class="mb-3">
-                    <label>Jumlah Barang</label>
-                    <input type="number" name="jumlah"
-                    class="form-control" required>
+                    <label for="jumlah">Jumlah Barang</label>
+                    <input
+                        type="number"
+                        id="jumlah"
+                        name="jumlah"
+                        class="form-control"
+                        min="1"
+                        step="1"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label for="bayar">Uang Pembayaran</label>
+                    <input
+                        type="number"
+                        id="bayar"
+                        name="bayar"
+                        class="form-control"
+                        min="0"
+                        step="1"
+                        required
+                    >
                 </div>
 
                 <button type="submit" class="btn btn-primary">
-
-                <div class="mb-3">
-                <label>Uang Pembayaran</label>
-                <input type="number" name="bayar"
-                class="form-control" min="0" required>
-                </div>
-
                     Hitung Total
                 </button>
 
